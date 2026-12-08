@@ -91,6 +91,10 @@
   {\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt, topsep=2pt]\small}
   {\end{itemize}}
 
+\newenvironment{cvnumbered}[1][]
+  {\begin{enumerate}[leftmargin=0.3in, label=\arabic*., labelsep=0.4em, itemsep=2pt, parsep=0pt, topsep=2pt, #1]\small}
+  {\end{enumerate}}
+
 % Status tag for manuscripts
 \newcommand{\status}[1]{\textbf{#1}}
 
@@ -134,7 +138,7 @@
 %-----------PUBLICATIONS-----------
 \section{Publications \normalfont\footnotesize (\jfa indicates joint first authorship)}
 
-\begin{cvlist}
+\begin{cvnumbered}
 \item \textbf{Puneet Velidi}, Maryclare Griffin, Juxin Liu, Brian Richardson, Jing Qian, Roland Matsouaka, Sujit Ghosh, Tanya Garcia, Farouk Nathoo.
 \textit{SPARTACCUS: Semiparametric Bayesian Proportional Hazards Model with a Censored Covariate in Huntington's Disease.}
 \status{In preparation}, 2026.
@@ -177,7 +181,7 @@
 \textit{Altered structural connectivity and functional brain dynamics in individuals with heavy alcohol use elucidated via network control theory.}
 \textbf{Biological Psychiatry: Cognitive Neuroscience and Neuroimaging}, 2024.
 \href{https://www.biologicalpsychiatrycnni.org/article/S2451-9022(24)00139-3/abstract}{\underline{Link}}
-\end{cvlist}
+\end{cvnumbered}
 
 %-----------AWARDS-----------
 \section{Scholarships, Awards, Recognitions}
@@ -189,7 +193,7 @@
 \textbf{2026} & \textbf{University of Victoria} | JJEM Graduate Award in Mathematics and Statistics & \textit{704 CAD} \\
 \addlinespace
 \textbf{2026} & \textbf{University of Victoria} | FGS Travel Award \newline
-\small Travel support for Bayesian Methods for the Social Sciences III at University College Dublin, Ireland, December 9--11, 2026; accepted poster, \textit{Further developments of generalized Jeffreys's approximate Bayes factor}. & \textit{600 CAD} \\
+\small Travel support for Bayesian Methods for the Social Sciences III at University College Dublin, Ireland, December 9--11, 2026; poster presentation, \textit{Further developments of generalized Jeffreys's approximate Bayes factor}. & \textit{600 CAD} \\
 \addlinespace
 \textbf{2026} & \textbf{ICSA-Canada Chapter} | Student/Postdoc Travel Scholarship Award \newline
 \small This award supports travel expenses for the International Chinese Statistical Association -- Canada Chapter 2026 Symposium in Montreal. & \textit{600 CAD} \\
@@ -242,7 +246,7 @@
 \section{Presentations}
 \textbf{\small \textit{Oral Presentations}}
 \vspace{-5pt}
-\begin{cvlist}
+\begin{cvnumbered}[series=presentations]
 \item \textit{Brain Fingerprinting of Principal-component derived fMRI BOLD functional connectivity.}
 The 7th ICSA-Canada Chapter Symposium, August \textbf{2026}. Montreal, QC.
 Invited Talk, \textbf{Invited Session Chair}. 
@@ -272,16 +276,19 @@ Cognition and Brain Sciences Seminar, University of Victoria, March \textbf{2025
 
 \item ``Network Control Theory in Neuroscience: Characterizing the Brain's Energy Landscape.''
 Maud Menten Institute / Mathematical and Statistical Biology Seminar, University of Victoria, February \textbf{2025}.
-\end{cvlist}
+\end{cvnumbered}
 
-\textbf{\small \textit{Poster Presentations}}
+\textbf{\small \textit{Conference Abstracts and Posters}}
 \vspace{-5pt}
-\begin{cvlist}
+\begin{cvnumbered}[resume=presentations]
 \item \textit{High-dose pulsed transcranial photobiomodulation shifts prefrontal BOLD fluctuations toward slower frequencies in major depressive disorder.}
 Cognitive Neuroscience Society (CNS) Annual Meeting, \textbf{2027}. Accepted poster.
 
 \item \textit{Further developments of generalized Jeffreys's approximate Bayes factor.}
-\href{https://bayesforshs3.sciencesconf.org/}{Bayesian Methods for the Social Sciences III}, University College Dublin, Ireland, December 9--11, \textbf{2026}. Accepted poster (upcoming).
+\href{https://bayesforshs3.sciencesconf.org/}{Bayesian Methods for the Social Sciences III}, University College Dublin, Ireland, December 9--11, \textbf{2026}. Poster presentation.
+
+\item \textit{Predicting Non-Replication with Generalized Approximate Objective Bayes Factors.}
+\href{https://bayesforshs3.sciencesconf.org/}{Bayesian Methods for the Social Sciences III}, University College Dublin, Ireland, December 9--11, \textbf{2026}.
 
 \item \textit{Cardiac and Neurological Characterization of Friedreich's Ataxia: An Exploratory Analysis of a Hispanic Cohort.}
 \href{https://ataxiacongress.org/}{International Congress for Ataxia Research (ICAR)}, Atlanta, GA, November 10--13, \textbf{2026}. \href{https://punnettsquare9331.github.io/posters/cardiac-neurological-friedreich-ataxia-icar-2026.pdf}{\underline{Poster}}
@@ -309,7 +316,7 @@ Organization for Human Brain Mapping 2024 Annual Meeting, June \textbf{2024}. Se
 
 \item \textit{Network control analysis of individuals with substance use disorder.}
 Organization for Human Brain Mapping 2023 Annual Meeting, July \textbf{2023}. Montreal, QC.
-\end{cvlist}
+\end{cvnumbered}
 
 %-----------RESEARCH EXPERIENCE-----------
 \section{Research Experience}
