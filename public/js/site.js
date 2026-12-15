@@ -31,7 +31,7 @@
     { name: "New York, NY", lat: 40.7128, lon: -74.006, note: "AI/ML · Memorial Sloan Kettering" },
     { name: "Boston, MA", lat: 42.3601, lon: -71.0589, note: "Research · Harvard Medical School & MGH" },
     { name: "Bentonville, AR", lat: 36.3729, lon: -94.2088, note: "Software engineering · Walmart Global Tech" },
-    { name: "San Francisco, CA", lat: 37.7749, lon: -122.4194, note: "Y Combinator interview · 2026" },
+    { name: "San Francisco, CA", lat: 37.7749, lon: -122.4194, note: "Travel · 2026" },
     { name: "Montreal, QC", lat: 45.5019, lon: -73.5674, note: "ICSA–Canada + OHBM" },
     { name: "Hamilton, ON", lat: 43.2557, lon: -79.8711, note: "Statistical Society of Canada · 2026" },
     { name: "Whistler, BC", lat: 50.1163, lon: -122.9574, note: "WNAR / IMS Annual Meeting · 2025" },
